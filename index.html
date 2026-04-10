@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatima El Aoud — Ausbildung als Konditorin</title>
+<meta name="description" content="Portfolio von Fatima El Aoud — Bewerberin für die Ausbildung als Konditorin in Deutschland. Leidenschaft für Patisserie, Präzision und kreatives Design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0a0a;
+    --bg-2:#111111;
+    --bg-3:#161616;
+    --line:rgba(201,169,97,.18);
+    --gold:#c9a961;
+    --gold-bright:#e6c878;
+    --gold-dark:#8c7338;
+    --ivory:#f5f1e8;
+    --ivory-dim:#cfc9bb;
+    --muted:#8a857a;
+    --serif:'Cormorant Garamond', serif;
+    --sans:'Jost', sans-serif;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ivory);
+    font-family:var(--sans);
+    font-weight:300;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1000;
+    opacity:.06;
+    mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:.01em}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+
+  .container{max-width:1280px;margin:0 auto;padding:0 40px}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    padding:24px 40px;
+    display:flex;justify-content:space-between;align-items:center;
+    backdrop-filter:blur(12px);
+    background:rgba(10,10,10,.55);
+    border-bottom:1px solid var(--line);
+    transition:padding .3s ease;
+  }
+  nav.scrolled{padding:16px 40px;background:rgba(10,10,10,.85)}
+  .brand{
+    font-family:var(--serif);
+    font-size:22px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+  }
+  .brand span{color:var(--gold)}
+  .nav-links{display:flex;gap:34px;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+  .nav-links a{position:relative;padding:6px 0;color:var(--ivory-dim);transition:color .3s}
+  .nav-links a::after{
+    content:'';position:absolute;left:0;bottom:0;height:1px;width:0;
+    background:var(--gold);transition:width .4s ease;
+  }
+  .nav-links a:hover{color:var(--gold)}
+  .nav-links a:hover::after{width:100%}
+  .menu-toggle{display:none;background:none;border:none;color:var(--gold);font-size:24px;cursor:pointer}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero-bg{
+    position:absolute;inset:0;z-index:-2;
+    background-image:url('images/03-dessert-table.jpg');
+    background-size:cover;background-position:center;
+    transform:scale(1.05);
+    animation:slowZoom 22s ease-in-out infinite alternate;
+  }
+  @keyframes slowZoom{to{transform:scale(1.18)}}
+  .hero::before{
+    content:'';position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(ellipse at center, transparent 0%, rgba(10,10,10,.6) 55%, rgba(10,10,10,.97) 100%),
+      linear-gradient(180deg, rgba(10,10,10,.5) 0%, rgba(10,10,10,.92) 100%);
+  }
+
+  .hero-content{text-align:center;padding:120px 24px 80px;max-width:920px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:18px;
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:32px;
+    opacity:0;animation:fadeUp 1s .2s forwards;
+  }
+  .eyebrow::before,.eyebrow::after{
+    content:'';width:40px;height:1px;background:var(--gold);
+  }
+  .hero h1{
+    font-size:clamp(46px,8vw,108px);
+    line-height:.95;
+    font-weight:300;
+    margin-bottom:24px;
+    opacity:0;animation:fadeUp 1.2s .4s forwards;
+  }
+  .hero h1 em{font-style:italic;color:var(--gold);font-weight:300}
+  .hero-title{
+    font-family:var(--serif);
+    font-size:clamp(20px,2.4vw,28px);
+    font-style:italic;
+    color:var(--ivory-dim);
+    margin-bottom:24px;
+    opacity:0;animation:fadeUp 1.2s .6s forwards;
+  }
+  .hero-location{
+    font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:36px;
+    opacity:0;animation:fadeUp 1.2s .7s forwards;
+  }
+  .hero-tagline{
+    font-size:14px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ivory-dim);max-width:620px;margin:0 auto 48px;line-height:1.9;
+    opacity:0;animation:fadeUp 1.2s .8s forwards;
+  }
+  .hero-cta{
+    display:inline-flex;align-items:center;gap:14px;
+    padding:18px 40px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+    transition:all .4s ease;
+    opacity:0;animation:fadeUp 1.2s 1s forwards;
+  }
+  .hero-cta:hover{background:var(--gold);color:var(--bg)}
+  .hero-cta svg{width:16px;height:16px;transition:transform .4s}
+  .hero-cta:hover svg{transform:translateX(4px)}
+
+  .scroll-hint{
+    position:absolute;bottom:32px;left:50%;transform:translateX(-50%);
+    font-size:10px;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--ivory-dim);
+    opacity:0;animation:fadeUp 1.2s 1.4s forwards;
+  }
+  .scroll-hint::after{
+    content:'';display:block;width:1px;height:48px;
+    background:linear-gradient(180deg,var(--gold),transparent);
+    margin:14px auto 0;animation:scrollLine 2s ease-in-out infinite;
+  }
+  @keyframes scrollLine{
+    0%,100%{transform:scaleY(.3);transform-origin:top}
+    50%{transform:scaleY(1);transform-origin:top}
+  }
+  @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+  .eyebrow,.hero h1,.hero-title,.hero-location,.hero-tagline,.hero-cta,.scroll-hint{transform:translateY(20px)}
+
+  /* ---------- SECTION BASE ---------- */
+  section{padding:140px 0;position:relative}
+  .section-label{
+    font-size:11px;letter-spacing:.4em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:20px;
+    display:flex;align-items:center;gap:16px;
+  }
+  .section-label::before{content:'';width:32px;height:1px;background:var(--gold)}
+  .section-title{
+    font-size:clamp(40px,5.5vw,72px);
+    line-height:1;
+    margin-bottom:60px;
+    font-weight:300;
+  }
+  .section-title em{font-style:italic;color:var(--gold);font-weight:300}
+
+  /* ---------- ABOUT ---------- */
+  .about{background:var(--bg-2)}
+  .about-grid{
+    display:grid;grid-template-columns:1fr 1.2fr;gap:90px;align-items:center;
+  }
+  .about-image{
+    position:relative;aspect-ratio:4/5;overflow:hidden;
+    border-radius:4px;
+    background:linear-gradient(180deg,#1a1a1a,#0a0a0a);
+  }
+  .about-image::after{
+    content:'';position:absolute;inset:0;
+    border:1px solid var(--gold);
+    transform:translate(20px,20px);
+    pointer-events:none;
+  }
+  .about-image img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform 1.2s ease}
+  .about-image:hover img{transform:scale(1.05)}
+  .about-text p{
+    font-size:17px;color:var(--ivory-dim);margin-bottom:24px;
+    line-height:1.85;
+  }
+  .about-text p:first-of-type::first-letter{
+    font-family:var(--serif);font-size:64px;float:left;
+    line-height:.85;padding:6px 12px 0 0;color:var(--gold);
+  }
+  .signature{
+    margin-top:36px;padding-top:28px;border-top:1px solid var(--line);
+    font-family:var(--serif);font-style:italic;font-size:22px;
+    color:var(--gold);
+  }
+
+  /* ---------- SKILLS ---------- */
+  .skills-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);
+  }
+  .skill-card{
+    background:var(--bg);padding:46px 32px;
+    transition:background .5s ease;position:relative;
+    min-height:260px;display:flex;flex-direction:column;
+  }
+  .skill-card:hover{background:var(--bg-3)}
+  .skill-num{
+    font-family:var(--serif);font-size:14px;color:var(--gold);
+    letter-spacing:.2em;margin-bottom:28px;
+  }
+  .skill-icon{
+    width:44px;height:44px;color:var(--gold);margin-bottom:22px;
+    transition:transform .5s ease;
+  }
+  .skill-card:hover .skill-icon{transform:translateY(-4px)}
+  .skill-card h3{font-size:22px;margin-bottom:12px;color:var(--ivory)}
+  .skill-card p{font-size:14px;color:var(--muted);line-height:1.7}
+
+  .skills-tags{
+    margin-top:60px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;
+  }
+  .tag{
+    padding:10px 22px;border:1px solid var(--line);
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--ivory-dim);transition:all .3s;
+  }
+  .tag:hover{border-color:var(--gold);color:var(--gold)}
+
+  /* ---------- GALLERY ---------- */
+  .gallery{background:var(--bg-2)}
+  .gallery-grid{
+    display:grid;grid-template-columns:repeat(12,1fr);
+    grid-auto-rows:160px;gap:16px;
+    grid-auto-flow:dense;
+  }
+  .gallery-item{
+    position:relative;overflow:hidden;cursor:pointer;
+    border-radius:2px;background:var(--bg-3);
+  }
+  .gallery-item img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform 1.2s cubic-bezier(.2,.8,.2,1), filter .6s;
+    filter:saturate(.9) brightness(.94);
+  }
+  .gallery-item:hover img{transform:scale(1.08);filter:saturate(1.08) brightness(1.02)}
+  .gallery-item::after{
+    content:'';position:absolute;inset:0;
+    background:linear-gradient(180deg,transparent 45%,rgba(10,10,10,.88));
+    opacity:0;transition:opacity .5s;
+  }
+  .gallery-item:hover::after{opacity:1}
+  .gallery-caption{
+    position:absolute;left:24px;right:24px;bottom:20px;
+    color:var(--ivory);z-index:2;
+    transform:translateY(20px);opacity:0;
+    transition:all .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .gallery-item:hover .gallery-caption{transform:translateY(0);opacity:1}
+  .gallery-caption h4{font-size:20px;margin-bottom:4px}
+  .gallery-caption span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+
+  /* Bento spans — 10 items */
+  .gi-1{grid-column:span 6;grid-row:span 2}   /* feature wide */
+  .gi-2{grid-column:span 3;grid-row:span 2}
+  .gi-3{grid-column:span 3;grid-row:span 2}
+  .gi-4{grid-column:span 4;grid-row:span 2}
+  .gi-5{grid-column:span 4;grid-row:span 2}
+  .gi-6{grid-column:span 4;grid-row:span 2}
+  .gi-7{grid-column:span 3;grid-row:span 2}
+  .gi-8{grid-column:span 3;grid-row:span 2}
+  .gi-9{grid-column:span 3;grid-row:span 2}
+  .gi-10{grid-column:span 3;grid-row:span 2}
+
+  /* ---------- TIMELINE (exp & education) ---------- */
+  .timeline{max-width:880px;margin:0 auto;position:relative}
+  .timeline::before{
+    content:'';position:absolute;left:140px;top:10px;bottom:10px;
+    width:1px;background:var(--line);
+  }
+  .exp-item{
+    display:grid;grid-template-columns:140px 1fr;gap:60px;
+    padding:34px 0;position:relative;
+  }
+  .exp-item::before{
+    content:'';position:absolute;left:137px;top:46px;
+    width:7px;height:7px;border-radius:50%;background:var(--gold);
+    box-shadow:0 0 0 4px var(--bg);
+  }
+  .education .exp-item::before{box-shadow:0 0 0 4px var(--bg-2)}
+  .exp-year{
+    font-family:var(--serif);font-size:18px;color:var(--gold);
+    font-style:italic;text-align:right;line-height:1.4;
+  }
+  .exp-content h3{font-size:23px;margin-bottom:6px}
+  .exp-content .place{
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;display:block;
+  }
+  .exp-content ul{list-style:none;padding:0}
+  .exp-content ul li{
+    color:var(--ivory-dim);font-size:15px;
+    padding-left:20px;position:relative;margin-bottom:6px;
+  }
+  .exp-content ul li::before{
+    content:'';position:absolute;left:0;top:11px;
+    width:8px;height:1px;background:var(--gold);
+  }
+  .exp-content p{color:var(--ivory-dim);font-size:15px}
+
+  .education{background:var(--bg-2)}
+
+  /* ---------- LANGUAGES & STRENGTHS ---------- */
+  .duo{background:var(--bg)}
+  .duo-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+  .duo-block h2{
+    font-size:clamp(32px,3.6vw,48px);margin-bottom:40px;
+    font-weight:300;line-height:1;
+  }
+  .duo-block h2 em{font-style:italic;color:var(--gold)}
+
+  .lang-list{list-style:none}
+  .lang-list li{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:20px 0;border-bottom:1px solid var(--line);
+  }
+  .lang-list .lang-name{font-family:var(--serif);font-size:22px;color:var(--ivory)}
+  .lang-list .lang-level{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);
+  }
+  .lang-list .bar{
+    flex:1;max-width:140px;height:1px;background:var(--line);margin:0 24px;position:relative;
+  }
+  .lang-list .bar i{
+    position:absolute;left:0;top:-1px;height:3px;background:var(--gold);
+  }
+
+  .strength-list{list-style:none}
+  .strength-list li{
+    padding:18px 0 18px 38px;
+    border-bottom:1px solid var(--line);
+    position:relative;font-size:17px;color:var(--ivory-dim);
+    font-family:var(--serif);font-style:italic;
+  }
+  .strength-list li::before{
+    content:'';position:absolute;left:0;top:50%;
+    width:22px;height:1px;background:var(--gold);
+  }
+
+  /* ---------- CERTIFICATE BAND ---------- */
+  .certificate{
+    background:var(--bg-2);
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:80px 0;text-align:center;
+  }
+  .cert-badge{
+    display:inline-flex;flex-direction:column;align-items:center;gap:14px;
+    padding:40px 60px;border:1px solid var(--gold);
+    background:rgba(201,169,97,.04);
+  }
+  .cert-badge svg{width:42px;height:42px;color:var(--gold)}
+  .cert-badge .label{
+    font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--ivory-dim);
+  }
+  .cert-badge .name{
+    font-family:var(--serif);font-size:32px;color:var(--ivory);font-style:italic;
+  }
+  .cert-badge .meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+
+  /* ---------- DOCUMENTS / ZEUGNISSE ---------- */
+  .documents{background:var(--bg)}
+  .docs-intro{
+    text-align:center;max-width:640px;margin:0 auto 70px;
+    color:var(--ivory-dim);font-size:16px;line-height:1.8;
+  }
+  .docs-group{margin-bottom:80px}
+  .docs-group:last-child{margin-bottom:0}
+  .docs-group-label{
+    display:flex;align-items:center;gap:20px;
+    margin-bottom:36px;
+  }
+  .docs-group-label::before,.docs-group-label::after{
+    content:'';flex:1;height:1px;background:var(--line);
+  }
+  .docs-group-label span{
+    font-family:var(--serif);font-style:italic;font-size:22px;
+    color:var(--gold);letter-spacing:.02em;
+  }
+  .docs-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:40px 32px;
+  }
+  .doc-card{
+    display:block;cursor:pointer;text-decoration:none;color:inherit;
+    transition:transform .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .doc-card:hover{transform:translateY(-6px)}
+  .doc-thumb{
+    position:relative;
+    aspect-ratio:1/1.414;
+    background:#f5f1e8;
+    padding:10px;
+    box-shadow:0 20px 40px rgba(0,0,0,.5), 0 0 0 1px rgba(201,169,97,.15);
+    overflow:hidden;
+    margin-bottom:22px;
+    transition:box-shadow .5s ease;
+  }
+  .doc-card:hover .doc-thumb{
+    box-shadow:0 28px 60px rgba(0,0,0,.7), 0 0 0 1px var(--gold);
+  }
+  .doc-thumb img{
+    width:100%;height:100%;object-fit:cover;object-position:top center;
+    filter:saturate(.96);transition:transform .8s ease;
+  }
+  .doc-card:hover .doc-thumb img{transform:scale(1.03)}
+  .doc-thumb::after{
+    content:'';position:absolute;top:50%;left:50%;
+    width:58px;height:58px;border-radius:50%;
+    background:rgba(10,10,10,.88);
+    border:1px solid var(--gold);
+    transform:translate(-50%,-50%) scale(.85);
+    opacity:0;
+    transition:all .4s ease;
+    background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9a961' stroke-width='1.5'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-5-5M11 8v6M8 11h6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:center;background-size:22px;
+  }
+  .doc-card:hover .doc-thumb::after{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  .doc-meta .doc-cat{
+    display:block;font-size:10px;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:8px;
+  }
+  .doc-meta h4{
+    font-size:19px;color:var(--ivory);margin-bottom:6px;
+    line-height:1.3;font-weight:400;
+  }
+  .doc-place{
+    display:block;font-size:12px;color:var(--muted);line-height:1.5;
+    letter-spacing:.03em;
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    background:var(--bg-2);text-align:center;padding:160px 0;position:relative;
+  }
+  .contact::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(ellipse at center,rgba(201,169,97,.06),transparent 70%);
+  }
+  .contact-inner{position:relative;max-width:760px;margin:0 auto;padding:0 24px}
+  .contact h2{
+    font-size:clamp(44px,6vw,84px);margin-bottom:24px;line-height:1;font-weight:300;
+  }
+  .contact h2 em{font-style:italic;color:var(--gold)}
+  .contact-sub{
+    color:var(--ivory-dim);font-size:17px;
+    margin-bottom:56px;max-width:520px;margin-left:auto;margin-right:auto;
+  }
+  .contact-methods{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+  .contact-card{
+    display:flex;align-items:center;gap:16px;
+    padding:22px 32px;
+    border:1px solid var(--line);
+    background:rgba(255,255,255,.02);
+    transition:all .4s ease;
+    min-width:300px;
+  }
+  .contact-card:hover{
+    border-color:var(--gold);
+    background:rgba(201,169,97,.05);
+    transform:translateY(-2px);
+  }
+  .contact-card svg{width:22px;height:22px;color:var(--gold);flex-shrink:0}
+  .contact-card .label{
+    font-size:10px;letter-spacing:.25em;text-transform:uppercase;
+    color:var(--muted);display:block;margin-bottom:4px;
+  }
+  .contact-card .value{font-size:14px;color:var(--ivory);direction:ltr}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding:48px 0;text-align:center;
+    border-top:1px solid var(--line);
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);
+  }
+  footer span{color:var(--gold)}
+
+  /* ---------- LIGHTBOX ---------- */
+  .lightbox{
+    position:fixed;inset:0;z-index:9999;
+    background:rgba(5,5,5,.96);
+    display:none;align-items:center;justify-content:center;
+    padding:40px;backdrop-filter:blur(8px);
+  }
+  .lightbox.active{display:flex;animation:lbFade .4s ease}
+  @keyframes lbFade{from{opacity:0}to{opacity:1}}
+  .lightbox img{
+    max-width:90vw;max-height:85vh;object-fit:contain;
+    border:1px solid var(--gold);
+    box-shadow:0 30px 80px rgba(0,0,0,.8);
+  }
+  .lb-close{
+    position:absolute;top:30px;right:36px;
+    width:48px;height:48px;border-radius:50%;
+    border:1px solid var(--gold);background:transparent;
+    color:var(--gold);font-size:22px;cursor:pointer;
+    transition:all .3s;
+  }
+  .lb-close:hover{background:var(--gold);color:var(--bg);transform:rotate(90deg)}
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    width:56px;height:56px;border-radius:50%;
+    border:1px solid var(--gold);background:transparent;
+    color:var(--gold);font-size:22px;cursor:pointer;
+    transition:all .3s;
+  }
+  .lb-nav:hover{background:var(--gold);color:var(--bg)}
+  .lb-prev{left:36px}
+  .lb-next{right:36px}
+
+  /* ---------- WHATSAPP FLOAT ---------- */
+  .wa-float{
+    position:fixed;bottom:28px;right:28px;z-index:90;
+    width:58px;height:58px;border-radius:50%;
+    background:#25D366;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.4), 0 0 0 0 rgba(37,211,102,.5);
+    transition:all .3s;
+    animation:pulseWa 2.4s ease-out infinite;
+  }
+  @keyframes pulseWa{
+    0%{box-shadow:0 10px 30px rgba(0,0,0,.4), 0 0 0 0 rgba(37,211,102,.5)}
+    70%{box-shadow:0 10px 30px rgba(0,0,0,.4), 0 0 0 18px rgba(37,211,102,0)}
+    100%{box-shadow:0 10px 30px rgba(0,0,0,.4), 0 0 0 0 rgba(37,211,102,0)}
+  }
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:30px;height:30px;color:#fff}
+
+  /* ---------- REVEAL ---------- */
+  .reveal{opacity:0;transform:translateY(40px);transition:all 1s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1;transform:translateY(0)}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:960px){
+    .container{padding:0 24px}
+    nav{padding:18px 24px}
+    nav.scrolled{padding:14px 24px}
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;background:var(--bg);padding:24px;gap:20px;
+      border-bottom:1px solid var(--line);}
+    .nav-links.open{display:flex}
+    .menu-toggle{display:block}
+    section{padding:90px 0}
+    .about-grid{grid-template-columns:1fr;gap:50px}
+    .about-image{max-width:360px;margin:0 auto}
+    .skills-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery-grid{grid-template-columns:repeat(6,1fr);grid-auto-rows:140px}
+    .gi-1{grid-column:span 6;grid-row:span 2}
+    .gi-2,.gi-3{grid-column:span 3;grid-row:span 2}
+    .gi-4,.gi-5,.gi-6{grid-column:span 3;grid-row:span 2}
+    .gi-6{grid-column:span 6}
+    .gi-7,.gi-8,.gi-9,.gi-10{grid-column:span 3;grid-row:span 2}
+    .timeline::before{left:0}
+    .exp-item{grid-template-columns:1fr;gap:14px;padding-left:24px}
+    .exp-item::before{left:-3px;top:14px}
+    .exp-year{text-align:left;font-size:16px}
+    .duo-grid{grid-template-columns:1fr;gap:60px}
+    .docs-grid{grid-template-columns:repeat(2,1fr);gap:28px 20px}
+    .docs-group{margin-bottom:60px}
+    .lb-prev{left:12px}.lb-next{right:12px}
+    .lb-close{top:18px;right:18px}
+    .cert-badge{padding:32px 32px}
+    .wa-float{bottom:20px;right:20px;width:52px;height:52px}
+  }
+  @media (max-width:560px){
+    .docs-grid{grid-template-columns:1fr;gap:34px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav id="nav">
+  <div class="brand">El<span>·</span>Aoud</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">Über mich</a>
+    <a href="#skills">Fähigkeiten</a>
+    <a href="#gallery">Portfolio</a>
+    <a href="#experience">Erfahrung</a>
+    <a href="#education">Bildung</a>
+    <a href="#documents">Zeugnisse</a>
+    <a href="#contact">Kontakt</a>
+  </div>
+  <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="eyebrow">Portfolio · 2026</div>
+    <h1>Fatima <em>El&nbsp;Aoud</em></h1>
+    <div class="hero-title">Ausbildung als Konditorin</div>
+    <div class="hero-location">Ait Melloul · Agadir · Marokko</div>
+    <p class="hero-tagline">Leidenschaft für Patisserie · Präzision im Detail · Kreativität in jedem Dessert</p>
+    <a href="#about" class="hero-cta">
+      Entdecken
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+  <div class="scroll-hint">Scrollen</div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="images/portrait.jpg" alt="Fatima El Aoud — Konditorin">
+      </div>
+      <div class="about-text reveal">
+        <div class="section-label">Über mich</div>
+        <h2 class="section-title">Mit <em>Hingabe</em><br>zur Patisserie</h2>
+        <p>Ich bin eine leidenschaftliche Konditorin mit einer großen Begeisterung für die Herstellung von Kuchen, Gebäck und kreativen Desserts. Durch meine Ausbildung und Praktika konnte ich wertvolle Erfahrungen sammeln und meine Fähigkeiten kontinuierlich verbessern.</p>
+        <p>Ich arbeite sorgfältig, hygienisch und gerne im Team. Mein Ziel ist es, meine Kenntnisse in Deutschland weiterzuentwickeln und eine erfolgreiche Ausbildung als Konditorin zu absolvieren.</p>
+        <div class="signature">— Motiviert · Kreativ · Sorgfältig</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Fähigkeiten</div>
+      <h2 class="section-title">Was mich <em>auszeichnet</em></h2>
+    </div>
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <div class="skill-num">01</div>
+        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 14h16v6H4zM6 14V9a6 6 0 0 1 12 0v5"/><path d="M9 9V6M12 9V5M15 9V6"/></svg>
+        <h3>Backen &amp; Konditorei</h3>
+        <p>Herstellung von Torten, Kuchen, Macarons und feinem Gebäck nach klassischen und modernen Rezepten.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-num">02</div>
+        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M8 12c1-3 7-3 8 0M9 9h.01M15 9h.01"/></svg>
+        <h3>Dekoration</h3>
+        <p>Kreatives Anrichten und elegantes Verzieren von Desserts mit Fokus auf modernes Design und Ästhetik.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-num">03</div>
+        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L4 6v6c0 5 3.5 9.5 8 10 4.5-.5 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Hygiene · HACCP</h3>
+        <p>Strikte Einhaltung der HACCP-Standards: Lebensmittelsicherheit, Sauberkeit und korrekte Lagerung.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-num">04</div>
+        <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3 2.5-5 6-5s6 2 6 5M14 20c0-2 1.5-3.5 3.5-3.5S21 18 21 20"/></svg>
+        <h3>Teamarbeit</h3>
+        <p>Effiziente Zusammenarbeit in der Backstube, freundlich, zuverlässig und hilfsbereit gegenüber Kollegen.</p>
+      </div>
+    </div>
+
+    <div class="skills-tags reveal">
+      <span class="tag">Genauigkeit</span>
+      <span class="tag">Kreativität</span>
+      <span class="tag">Abwiegen nach Rezept</span>
+      <span class="tag">Verpackung</span>
+      <span class="tag">Microsoft Office</span>
+      <span class="tag">Qualitätskontrolle</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">Meine <em>Kreationen</em></h2>
+    </div>
+    <div class="gallery-grid reveal">
+
+      <div class="gallery-item gi-1" data-src="images/01-fruit-entremets.jpg">
+        <img src="images/01-fruit-entremets.jpg" alt="Entremets en forme de fruits">
+        <div class="gallery-caption"><h4>Entremets aux Fruits</h4><span>Signature Collection</span></div>
+      </div>
+
+      <div class="gallery-item gi-2" data-src="images/02-wedding-cake.jpg">
+        <img src="images/02-wedding-cake.jpg" alt="Hochzeitstorte">
+        <div class="gallery-caption"><h4>Hochzeitstorte</h4><span>Évènement</span></div>
+      </div>
+
+      <div class="gallery-item gi-3" data-src="images/07-pink-macarons.jpg">
+        <img src="images/07-pink-macarons.jpg" alt="Macarons Framboise">
+        <div class="gallery-caption"><h4>Macarons Framboise</h4><span>Patisserie Française</span></div>
+      </div>
+
+      <div class="gallery-item gi-4" data-src="images/04-raspberry-bar.jpg">
+        <img src="images/04-raspberry-bar.jpg" alt="Himbeer-Entremet">
+        <div class="gallery-caption"><h4>Himbeer Entremet</h4><span>Dessert</span></div>
+      </div>
+
+      <div class="gallery-item gi-5" data-src="images/05-caramel-bar.jpg">
+        <img src="images/05-caramel-bar.jpg" alt="Karamell-Mandel Dessert">
+        <div class="gallery-caption"><h4>Caramel Amande</h4><span>Premium</span></div>
+      </div>
+
+      <div class="gallery-item gi-6" data-src="images/06-mango-domes.jpg">
+        <img src="images/06-mango-domes.jpg" alt="Mango Schokoladen Domes">
+        <div class="gallery-caption"><h4>Dômes Mangue · Chocolat</h4><span>Moderne Patisserie</span></div>
+      </div>
+
+      <div class="gallery-item gi-7" data-src="images/08-almond-pastries.jpg">
+        <img src="images/08-almond-pastries.jpg" alt="Mandelgebäck">
+        <div class="gallery-caption"><h4>Pastilla Sucrée</h4><span>Tradition</span></div>
+      </div>
+
+      <div class="gallery-item gi-8" data-src="images/09-moon-cookies.jpg">
+        <img src="images/09-moon-cookies.jpg" alt="Glasierte Kekse">
+        <div class="gallery-caption"><h4>Biscuits Glacés</h4><span>Fine Sweets</span></div>
+      </div>
+
+      <div class="gallery-item gi-9" data-src="images/10-briwat-shrimp.jpg">
+        <img src="images/10-briwat-shrimp.jpg" alt="Kadayif mit Garnelen">
+        <div class="gallery-caption"><h4>Kadayif aux Crevettes</h4><span>Spécialité Salée</span></div>
+      </div>
+
+      <div class="gallery-item gi-10" data-src="images/12-savory-display.jpg">
+        <img src="images/12-savory-display.jpg" alt="Buffet Salé">
+        <div class="gallery-caption"><h4>Buffet Salé</h4><span>Catering</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="justify-content:center">Berufserfahrung</div>
+      <h2 class="section-title">Meine <em>Praktika</em></h2>
+    </div>
+    <div class="timeline reveal">
+
+      <div class="exp-item">
+        <div class="exp-year">02 Apr 2024<br>23 Jul 2024</div>
+        <div class="exp-content">
+          <h3>Praktikum — Moderne Konditorei</h3>
+          <span class="place">Ste Meta Tikida · Agadir</span>
+          <ul>
+            <li>Herstellung von Kuchen und Backwaren</li>
+            <li>Abwiegen der Zutaten nach Rezept</li>
+            <li>Dekoration und Präsentation</li>
+            <li>Einhaltung der Hygieneregeln</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">20 Dez 2023<br>15 Apr 2024</div>
+        <div class="exp-content">
+          <h3>Praktikum — Moderne Konditorei</h3>
+          <span class="place">Golf de l'Océan S.A · Ait Melloul, Agadir</span>
+          <ul>
+            <li>Vorbereitung von Zutaten</li>
+            <li>Unterstützung bei Produktion und Präsentation</li>
+            <li>Verpackung von Produkten</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">01 Dez 2023<br>29 Feb 2024</div>
+        <div class="exp-content">
+          <h3>Praktikum — Moderne Konditorei</h3>
+          <span class="place">Ausbildungszentrum Atlantique · Agadir</span>
+          <ul>
+            <li>Herstellung von Backwaren und Torten</li>
+            <li>Dekoration von Desserts</li>
+            <li>Einhaltung von Hygiene- und Qualitätsstandards</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="education" id="education">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="justify-content:center">Bildung</div>
+      <h2 class="section-title">Mein <em>Werdegang</em></h2>
+    </div>
+    <div class="timeline reveal">
+
+      <div class="exp-item">
+        <div class="exp-year">2024 — 2025</div>
+        <div class="exp-content">
+          <h3>Deutschkurs</h3>
+          <span class="place">Sprachzentrum Germarok</span>
+          <p>Intensive Sprachausbildung bis zum Niveau B2 für die berufliche Weiterentwicklung in Deutschland.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">2023 — 2024</div>
+        <div class="exp-content">
+          <h3>Diplom — Moderne Konditorei</h3>
+          <span class="place">Ausbildungszentrum Atlantique · Agadir</span>
+          <p>Theoretische und praktische Ausbildung in moderner Patisserie, Konditorei-Techniken und Hygienevorschriften.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">bis 2021</div>
+        <div class="exp-content">
+          <h3>Schulbildung</h3>
+          <span class="place">Gymnasium Sidi Hmad Ou Amer</span>
+          <p>Allgemeinbildende Schulbildung mit erfolgreichem Abschluss.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-year">2025</div>
+        <div class="exp-content">
+          <h3>Online-Weiterbildung</h3>
+          <span class="place">Mindluster · Cursa</span>
+          <p>Online-Kurse in Küche und Patisserie zur kontinuierlichen Verbesserung der praktischen Fähigkeiten.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATE ============ -->
+<section class="certificate">
+  <div class="container reveal">
+    <div class="cert-badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="12" cy="9" r="6"/>
+        <path d="M9 14l-2 7 5-3 5 3-2-7"/>
+        <circle cx="12" cy="9" r="2.5"/>
+      </svg>
+      <span class="label">Zertifikat</span>
+      <span class="name">Goethe-Zertifikat B2</span>
+      <span class="meta">Goethe-Institut · 2026</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LANGUAGES & STRENGTHS ============ -->
+<section class="duo">
+  <div class="container">
+    <div class="duo-grid">
+
+      <div class="duo-block reveal">
+        <div class="section-label">Sprachen</div>
+        <h2>Meine <em>Sprachen</em></h2>
+        <ul class="lang-list">
+          <li>
+            <span class="lang-name">Arabisch</span>
+            <span class="bar"><i style="width:100%"></i></span>
+            <span class="lang-level">Muttersprache</span>
+          </li>
+          <li>
+            <span class="lang-name">Deutsch</span>
+            <span class="bar"><i style="width:75%"></i></span>
+            <span class="lang-level">B2</span>
+          </li>
+          <li>
+            <span class="lang-name">Französisch</span>
+            <span class="bar"><i style="width:80%"></i></span>
+            <span class="lang-level">Gut</span>
+          </li>
+          <li>
+            <span class="lang-name">Englisch</span>
+            <span class="bar"><i style="width:70%"></i></span>
+            <span class="lang-level">Gut</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="duo-block reveal">
+        <div class="section-label">Stärken</div>
+        <h2>Meine <em>Stärken</em></h2>
+        <ul class="strength-list">
+          <li>Seriös bei der Arbeit</li>
+          <li>Ergreift die Initiative</li>
+          <li>Motiviert und engagiert</li>
+          <li>Sorgfältig auch unter Druck</li>
+          <li>Kreativ und detailorientiert</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTS / ZEUGNISSE ============ -->
+<section class="documents" id="documents">
+  <div class="container">
+    <div class="reveal" style="text-align:center">
+      <div class="section-label" style="justify-content:center">Zeugnisse</div>
+      <h2 class="section-title">Meine <em>Dokumente</em></h2>
+      <p class="docs-intro">Alle offiziellen Zeugnisse, Bescheinigungen und Zertifikate als beglaubigte deutsche Übersetzungen. Klicken Sie zum Vergrößern.</p>
+    </div>
+
+    <!-- GROUP: Schul- & Ausbildungszeugnisse -->
+    <div class="docs-group reveal">
+      <div class="docs-group-label"><span>Schul- &amp; Ausbildungszeugnisse</span></div>
+      <div class="docs-grid">
+
+        <a class="doc-card" data-src="docs/01-schulbescheinigung.jpg">
+          <div class="doc-thumb"><img src="docs/01-schulbescheinigung.jpg" alt="Schulbescheinigung"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Schulzeugnis</span>
+            <h4>Schulbescheinigung</h4>
+            <span class="doc-place">Gymnasium Sidi Hmad Ou Amer · 2020 – 2021</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/02-ausbildungsbescheinigung.jpg">
+          <div class="doc-thumb"><img src="docs/02-ausbildungsbescheinigung.jpg" alt="Ausbildungsbescheinigung"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Ausbildung</span>
+            <h4>Ausbildungsbescheinigung Moderne Konditorei</h4>
+            <span class="doc-place">Centre Atlantique Formation · 9 Monate · 2024</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- GROUP: Praktikumszeugnisse -->
+    <div class="docs-group reveal">
+      <div class="docs-group-label"><span>Praktikumszeugnisse</span></div>
+      <div class="docs-grid">
+
+        <a class="doc-card" data-src="docs/03-praktikum-atlantique-form.jpg">
+          <div class="doc-thumb"><img src="docs/03-praktikum-atlantique-form.jpg" alt="Praktikum Atlantique"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Praktikum · Bewertung</span>
+            <h4>Centre Atlantique Formation</h4>
+            <span class="doc-place">Agadir · 01.12.2023 – 29.02.2024</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/05-praktikum-meta-tikida-form.jpg">
+          <div class="doc-thumb"><img src="docs/05-praktikum-meta-tikida-form.jpg" alt="Praktikum Meta Tikida"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Praktikum · Bewertung</span>
+            <h4>Ste Meta Tikida GmbH</h4>
+            <span class="doc-place">Agadir · 02.04.2024 – 23.07.2024</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/04-praktikum-meta-tikida-gesamt.jpg">
+          <div class="doc-thumb"><img src="docs/04-praktikum-meta-tikida-gesamt.jpg" alt="Gesamtbeurteilung Meta Tikida"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Gesamtbeurteilung</span>
+            <h4>Ste Meta Tikida GmbH</h4>
+            <span class="doc-place">„Über den Erwartungen liegend"</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/06-praktikum-timimt-form.jpg">
+          <div class="doc-thumb"><img src="docs/06-praktikum-timimt-form.jpg" alt="Praktikum Konditorei Timimt"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Praktikum · Bewertung</span>
+            <h4>Konditorei Timimt</h4>
+            <span class="doc-place">03.08.2024 – 09.12.2024</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/07-praktikum-timimt-gesamt.jpg">
+          <div class="doc-thumb"><img src="docs/07-praktikum-timimt-gesamt.jpg" alt="Gesamtbeurteilung Timimt"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Gesamtbeurteilung</span>
+            <h4>Konditorei Timimt</h4>
+            <span class="doc-place">„Über den Erwartungen liegend"</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/08-praktikum-golf-ocean-form.jpg">
+          <div class="doc-thumb"><img src="docs/08-praktikum-golf-ocean-form.jpg" alt="Praktikum Golf de l'Océan"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Praktikum · Bewertung</span>
+            <h4>Golf de l'Océan S.A</h4>
+            <span class="doc-place">Ait Melloul · 20.12.2024 – 15.04.2025</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/09-praktikum-golf-ocean-gesamt.jpg">
+          <div class="doc-thumb"><img src="docs/09-praktikum-golf-ocean-gesamt.jpg" alt="Gesamtbeurteilung Golf de l'Océan"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Gesamtbeurteilung</span>
+            <h4>Golf de l'Océan · Earth Event Co.</h4>
+            <span class="doc-place">„Über den Erwartungen liegend"</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- GROUP: Online Zertifikate -->
+    <div class="docs-group reveal">
+      <div class="docs-group-label"><span>Online Zertifikate &amp; Weiterbildung</span></div>
+      <div class="docs-grid">
+
+        <a class="doc-card" data-src="docs/10-zertifikat-cursa-de.jpg">
+          <div class="doc-thumb"><img src="docs/10-zertifikat-cursa-de.jpg" alt="Cursa Zertifikat Deutsch"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Zertifikat</span>
+            <h4>Berufsabschluss als Konditorin</h4>
+            <span class="doc-place">Cursa · Europäisches Ausbildungszentrum · 2025</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/11-zertifikat-cursa-en.jpg">
+          <div class="doc-thumb"><img src="docs/11-zertifikat-cursa-en.jpg" alt="Cursa CAP Pâtissier"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Zertifikat</span>
+            <h4>CAP Pâtissier avec CEF</h4>
+            <span class="doc-place">Cursa · 2025</span>
+          </div>
+        </a>
+
+        <a class="doc-card" data-src="docs/12-zertifikat-mindluster.jpg">
+          <div class="doc-thumb"><img src="docs/12-zertifikat-mindluster.jpg" alt="MindLuster Zertifikat"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Zertifikat</span>
+            <h4>Chocolate Zucchini Muffins</h4>
+            <span class="doc-place">MindLuster · 2025</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- GROUP: Amtliche Dokumente -->
+    <div class="docs-group reveal">
+      <div class="docs-group-label"><span>Amtliche Dokumente</span></div>
+      <div class="docs-grid">
+
+        <a class="doc-card" data-src="docs/13-strafregister.jpg">
+          <div class="doc-thumb"><img src="docs/13-strafregister.jpg" alt="Strafregisterauszug"></div>
+          <div class="doc-meta">
+            <span class="doc-cat">Führungszeugnis</span>
+            <h4>Auszug aus dem Strafregister</h4>
+            <span class="doc-place">Königreich Marokko · Gültig 2025</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-inner reveal">
+    <div class="section-label" style="justify-content:center">Kontakt</div>
+    <h2>Lassen Sie uns <em>sprechen</em></h2>
+    <p class="contact-sub">Ich freue mich auf Ihre Rückmeldung und die Möglichkeit, mich persönlich vorzustellen.</p>
+    <div class="contact-methods">
+      <a href="mailto:elaoud00fatima@gmail.com" class="contact-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+        <div><span class="label">E-Mail</span><span class="value">elaoud00fatima@gmail.com</span></div>
+      </a>
+      <a href="tel:+212625722990" class="contact-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        <div><span class="label">Telefon</span><span class="value">+212 625 722 990</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Fatima El Aoud · Portfolio erstellt mit <span>♦</span> Portfolio.DE
+</footer>
+
+<!-- ============ WHATSAPP FLOAT ============ -->
+<a class="wa-float" href="https://wa.me/212625722990" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.003 3C9.373 3 4 8.373 4 15c0 2.39.71 4.61 1.93 6.47L4 29l7.73-2.02A12.04 12.04 0 0 0 16 27c6.63 0 12-5.373 12-12S22.633 3 16.003 3zm0 21.7c-1.89 0-3.65-.52-5.17-1.42l-.37-.22-4.59 1.2 1.22-4.47-.24-.38A9.68 9.68 0 0 1 6.3 15c0-5.35 4.36-9.7 9.7-9.7 5.35 0 9.7 4.35 9.7 9.7 0 5.35-4.35 9.7-9.7 9.7zm5.56-7.27c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15s-.77.97-.95 1.17c-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.12 3.23 5.12 4.53.72.31 1.27.5 1.7.64.72.23 1.37.2 1.88.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" onclick="closeLb()">✕</button>
+  <button class="lb-nav lb-prev" onclick="navLb(-1)">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav lb-next" onclick="navLb(1)">›</button>
+</div>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  let currentGroup = [];
+  let idx = 0;
+
+  function openLb(group, i){
+    currentGroup = group;
+    idx = i;
+    lbImg.src = group[idx].dataset.src;
+    lb.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  const galleryItems = [...document.querySelectorAll('.gallery-item')];
+  galleryItems.forEach((it, i) => {
+    it.addEventListener('click', () => openLb(galleryItems, i));
+  });
+
+  const docItems = [...document.querySelectorAll('.doc-card')];
+  docItems.forEach((it, i) => {
+    it.addEventListener('click', (e) => { e.preventDefault(); openLb(docItems, i); });
+  });
+
+  function closeLb(){ lb.classList.remove('active'); document.body.style.overflow=''; }
+  function navLb(d){
+    if (!currentGroup.length) return;
+    idx = (idx + d + currentGroup.length) % currentGroup.length;
+    lbImg.src = currentGroup[idx].dataset.src;
+  }
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('active')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowRight') navLb(1);
+    if (e.key === 'ArrowLeft') navLb(-1);
+  });
+
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+</script>
+</body>
+</html>
